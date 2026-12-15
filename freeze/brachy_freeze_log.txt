@@ -1,0 +1,5 @@
+frozen_utc=2026-12-15T02:08:10Z
+brachy_predictions.csv sha256=2322a2c83c28f3850de299a8d6e74d27db798dca02010944a6a49f43cd92fc3e
+brachy_analysis_plan.txt sha256=5e146c043591deb27fa547aa3a2481c8c34bb45049e940591f0bf14a21688ba1
+mapped Arabidopsis genes=14467 core26=13 core48=29 top200=100
+OSD-375 data downloaded before freeze: none (only the OSDR file list was queried)

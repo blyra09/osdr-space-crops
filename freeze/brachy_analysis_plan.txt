@@ -1,0 +1,12 @@
+OSD-375 confirmatory transfer test - analysis plan, frozen before any OSD-375 data are opened.
+Data: OSD-375 raw reads, processed with the GeneLab bulk RNA-seq pipeline (STAR + RSEM, Ensembl B. distachyon).
+Arms: each accession x tissue (root, shoot) flight vs ground; wild-type accessions only.
+Primary test (one per tissue, pooled over accessions with accession as a blocking factor): Spearman correlation
+between Arabidopsis pooled z (brachy_predictions.csv, column z) and the Brachypodium flight-vs-ground moderated t,
+over all mapped orthologs. Null: sample-label relabelling within accession. One-sided, H1: rho > 0. Alpha 0.05,
+Holm across the two tissues. Equivalence: report the one-sided 95% upper bound on rho.
+Secondary: CAMERA (inter-gene correlation adjusted) on top-200 up vs down sets; sign agreement for core26/core48
+with one-to-one orthologs reported separately.
+Interpretation fixed in advance: rho upper bound < 0.10 in both tissues = seedling consensus does not transfer
+across species even at matched age and hardware; significant positive rho = species is not the barrier, so the
+tomato failure points to age, tissue or chamber.

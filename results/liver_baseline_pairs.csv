@@ -1,0 +1,92 @@
+a,b,group,rho
+OSD-137,OSD-173,across,0.056
+OSD-137,OSD-242,across,-0.003
+OSD-137,OSD-245 ISS,within on-orbit,-0.061
+OSD-137,OSD-245 return,across,-0.014
+OSD-137,OSD-379 ISS old,within on-orbit,-0.051
+OSD-137,OSD-379 ISS young,within on-orbit,-0.057
+OSD-137,OSD-379 return old,across,-0.038
+OSD-137,OSD-379 return young,across,-0.02
+OSD-137,OSD-463,across,-0.039
+OSD-137,OSD-47,within on-orbit,-0.002
+OSD-137,OSD-48 carcass,within on-orbit,-0.002
+OSD-137,OSD-48 dissected,within on-orbit,-0.027
+OSD-137,OSD-686,across,0.007
+OSD-173,OSD-242,within return,0.129
+OSD-173,OSD-245 ISS,across,-0.241
+OSD-173,OSD-245 return,within return,0.067
+OSD-173,OSD-379 ISS old,across,-0.123
+OSD-173,OSD-379 ISS young,across,-0.086
+OSD-173,OSD-379 return old,within return,-0.209
+OSD-173,OSD-379 return young,within return,-0.098
+OSD-173,OSD-463,within return,0.214
+OSD-173,OSD-47,across,0.07
+OSD-173,OSD-48 carcass,across,-0.122
+OSD-173,OSD-48 dissected,across,0.016
+OSD-173,OSD-686,within return,0.059
+OSD-242,OSD-245 ISS,across,0.074
+OSD-242,OSD-245 return,within return,0.045
+OSD-242,OSD-379 ISS old,across,0.014
+OSD-242,OSD-379 ISS young,across,0.013
+OSD-242,OSD-379 return old,within return,-0.029
+OSD-242,OSD-379 return young,within return,0.068
+OSD-242,OSD-463,within return,0.22
+OSD-242,OSD-47,across,0.197
+OSD-242,OSD-48 carcass,across,-0.103
+OSD-242,OSD-48 dissected,across,-0.102
+OSD-242,OSD-686,within return,0.189
+OSD-245 ISS,OSD-245 return,across,0.255
+OSD-245 ISS,OSD-379 ISS old,within on-orbit,0.291
+OSD-245 ISS,OSD-379 ISS young,within on-orbit,0.381
+OSD-245 ISS,OSD-379 return old,across,0.193
+OSD-245 ISS,OSD-379 return young,across,0.073
+OSD-245 ISS,OSD-463,across,0.122
+OSD-245 ISS,OSD-47,within on-orbit,0.022
+OSD-245 ISS,OSD-48 carcass,within on-orbit,0.198
+OSD-245 ISS,OSD-48 dissected,within on-orbit,-0.074
+OSD-245 ISS,OSD-686,across,0.013
+OSD-245 return,OSD-379 ISS old,across,-0.0
+OSD-245 return,OSD-379 ISS young,across,0.187
+OSD-245 return,OSD-379 return old,within return,0.087
+OSD-245 return,OSD-379 return young,within return,-0.005
+OSD-245 return,OSD-463,within return,0.052
+OSD-245 return,OSD-47,across,-0.035
+OSD-245 return,OSD-48 carcass,across,-0.051
+OSD-245 return,OSD-48 dissected,across,0.047
+OSD-245 return,OSD-686,within return,0.149
+OSD-379 ISS old,OSD-379 ISS young,within on-orbit,0.371
+OSD-379 ISS old,OSD-379 return old,across,0.069
+OSD-379 ISS old,OSD-379 return young,across,-0.017
+OSD-379 ISS old,OSD-463,across,-0.113
+OSD-379 ISS old,OSD-47,within on-orbit,-0.059
+OSD-379 ISS old,OSD-48 carcass,within on-orbit,0.288
+OSD-379 ISS old,OSD-48 dissected,within on-orbit,-0.158
+OSD-379 ISS old,OSD-686,across,-0.008
+OSD-379 ISS young,OSD-379 return old,across,0.162
+OSD-379 ISS young,OSD-379 return young,across,-0.042
+OSD-379 ISS young,OSD-463,across,0.052
+OSD-379 ISS young,OSD-47,within on-orbit,0.062
+OSD-379 ISS young,OSD-48 carcass,within on-orbit,0.091
+OSD-379 ISS young,OSD-48 dissected,within on-orbit,-0.114
+OSD-379 ISS young,OSD-686,across,0.052
+OSD-379 return old,OSD-379 return young,within return,0.299
+OSD-379 return old,OSD-463,within return,0.055
+OSD-379 return old,OSD-47,across,0.046
+OSD-379 return old,OSD-48 carcass,across,0.057
+OSD-379 return old,OSD-48 dissected,across,0.053
+OSD-379 return old,OSD-686,within return,-0.066
+OSD-379 return young,OSD-463,within return,0.03
+OSD-379 return young,OSD-47,across,0.1
+OSD-379 return young,OSD-48 carcass,across,0.109
+OSD-379 return young,OSD-48 dissected,across,-0.028
+OSD-379 return young,OSD-686,within return,-0.011
+OSD-463,OSD-47,across,0.218
+OSD-463,OSD-48 carcass,across,-0.041
+OSD-463,OSD-48 dissected,across,-0.004
+OSD-463,OSD-686,within return,0.006
+OSD-47,OSD-48 carcass,within on-orbit,-0.087
+OSD-47,OSD-48 dissected,within on-orbit,-0.11
+OSD-47,OSD-686,across,0.017
+OSD-48 carcass,OSD-48 dissected,within on-orbit,0.045
+OSD-48 carcass,OSD-686,across,-0.102
+OSD-48 dissected,OSD-686,across,-0.063
