@@ -1,0 +1,10 @@
+OSD-375 blind test - deviations from the frozen analysis plan, recorded BEFORE any OSD-375 expression data were quantified.
+Written 2026-12-14 (US Eastern), after the freeze commit was made public (github.com/blyra09/osdr-space-crops).
+1. Quantification: the plan named the GeneLab pipeline (STAR + RSEM). OSD-375 raw reads total ~463 GB, too large for the
+   available workspace, so each sample is quantified with kallisto 0.52.0 (pseudo-alignment) against the Ensembl Plants
+   B. distachyon v3.0 cDNA set, using the first 2,000,000 reads of the R1 file (single-end mode, -l 200 -s 30).
+   Transcript counts are summed to genes (BRADI IDs, as in the frozen predictions). The statistics, nulls and decision
+   rules are unchanged.
+2. Added as a declared secondary analysis (after the second judging round, before any OSD-375 data were seen): a noise
+   ceiling, the Spearman correlation between flight-vs-ground t-statistics of two disjoint accession groups in the same
+   tissue, reported alongside rho for interpretation. It does not change the primary test or its decision rule.
