@@ -34,7 +34,7 @@ for s in meta.index:
     a = pd.read_csv(f"{B}/q/{s}/abundance.tsv", sep="\t", usecols=["target_id", "est_counts"])
     cnt[s] = a.assign(g=a.target_id.map(t2g)).groupby("g").est_counts.sum()
 cnt = pd.DataFrame(cnt)
-P = pd.read_csv(f"{B}/../nasa/results/brachy_predictions.csv", index_col=0)
+P = pd.read_csv(os.environ.get("PRED", f"{B}/../nasa/results/brachy_predictions.csv"), index_col=0)
 z = P.groupby("bd").z.mean()
 top = P[P.set_top200]; up = set(top[top.lfc > 0].bd); dn = set(top[top.lfc < 0].bd)
 

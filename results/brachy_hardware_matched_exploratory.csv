@@ -1,0 +1,9 @@
+prediction_hardware,tissue,genes_mapped,rho,p_one_sided,p_lower_tail_exploratory,rho_upper95
+Veggie,Roots,7696,0.1585,0.025,0.9752,0.296
+Veggie,Shoots,7020,-0.1428,0.998,0.0022,-0.049
+BRIC,Roots,7698,-0.0459,0.6911,0.3091,0.0891
+BRIC,Shoots,7021,-0.2672,0.989,0.0112,-0.056
+EMCS,Roots,7685,-0.1432,0.9896,0.0106,-0.0309
+EMCS,Shoots,7011,0.1203,0.0288,0.9714,0.2276
+CARA,Roots,7532,0.0117,0.4063,0.5939,0.0902
+CARA,Shoots,6871,0.1346,0.057,0.9432,0.2733

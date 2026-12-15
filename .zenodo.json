@@ -1,0 +1,17 @@
+{
+  "title": "OSDR space crops: does the seedling spaceflight response transfer to crops?",
+  "description": "Pilot analyses for an entry in NASA's Data to Discovery Challenge (Space Crops track), using public data from the NASA Open Science Data Repository (OSDR). Includes a hardware-aware Arabidopsis spaceflight meta-analysis, a quantified seedling-to-crop transfer test on tomato (OSD-767), and a pre-registered blind test on Brachypodium distachyon (OSD-375) whose predictions and analysis plan were SHA-256-hashed and committed publicly before the data were opened. Analysis code was written with an AI assistant (Claude, Anthropic) under the author's direction.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Lyra, Brian"}
+  ],
+  "license": "MIT",
+  "keywords": ["spaceflight", "plant biology", "transcriptomics", "meta-analysis", "pre-registration", "NASA OSDR", "GeneLab"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/blyra09/osdr-space-crops", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "10.1038/s41526-023-00247-6", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.3390/life13030626", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.26030/rrtk-h481", "relation": "references", "scheme": "doi"}
+  ],
+  "notes": "Data are courtesy of the NASA Open Science Data Repository (https://osdr.nasa.gov/bio/repo)."
+}

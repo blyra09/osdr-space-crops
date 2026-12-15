@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "OSDR space crops: does the seedling spaceflight response transfer to crops?"
+abstract: >-
+  Pilot analyses for an entry in NASA's Data to Discovery Challenge (Space Crops
+  track), using public data from the NASA Open Science Data Repository (OSDR):
+  a hardware-aware Arabidopsis spaceflight meta-analysis, a quantified
+  seedling-to-crop transfer test on tomato (OSD-767), and a pre-registered blind
+  test on Brachypodium distachyon (OSD-375) with SHA-256-hashed predictions.
+type: software
+authors:
+  - family-names: Lyra
+    given-names: Brian
+license: MIT
+repository-code: "https://github.com/blyra09/osdr-space-crops"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords:
+  - spaceflight
+  - plant biology
+  - transcriptomics
+  - meta-analysis
+  - pre-registration
+  - NASA OSDR
+  - GeneLab

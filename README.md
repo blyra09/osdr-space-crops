@@ -31,10 +31,24 @@ The decision rule fixed in the plan was: a one-sided 95% upper bound on rho belo
 
 Deviations from the plan (written before any OSD-375 expression data were quantified) are in `results/brachy_deviations.txt`. The main one: reads were quantified with kallisto on the first 2 million R1 reads per sample instead of the full GeneLab STAR + RSEM pipeline, because the raw data (~463 GB) did not fit the available workspace. Per-sample mapping rates are in `results/brachy_mapping_qc.csv`. The test itself is `scripts/brachy_test.py` (quantification: `scripts/quant_one.sh`).
 
+### Exploratory follow-up: hardware-matched predictions (post hoc)
+
+After unblinding, the pooled Arabidopsis prediction was rebuilt from one hardware class at a time (same frozen ortholog map; z from `results/arabidopsis_meta_merged.csv`) and scored with the unchanged test script (`scripts/hardware_matched.py`; results in `results/brachy_hardware_matched_exploratory.csv`). The motivation: the Brachypodium flight grew in fan-ventilated Veggie units, while most Arabidopsis data come from sealed canisters and Petri plates.
+
+| Prediction built from | Roots rho (one-sided p) | Shoots rho |
+| --- | --- | --- |
+| Veggie | +0.16 (0.025) | -0.14 |
+| BRIC | -0.05 (0.69) | -0.27 |
+| EMCS | -0.14 (0.99) | +0.12 |
+| CARA | +0.01 (0.41) | +0.13 |
+
+Only the Veggie-matched prediction agrees with Brachypodium roots. This was not in the frozen plan, involves eight post hoc tests, and shoots do not follow, so it is a lead for a future pre-registered, hardware-matched test, not a finding.
+
 `freeze/tomato_predictions.csv` and `freeze/freeze_log.txt` hold the earlier tomato (OSD-767) freeze. That test has already been scored, so it is treated as exploratory.
 
 ## Contents
 
+- `CITATION.cff`, `.zenodo.json` — citation and archive metadata; `requirements.txt` — package versions used.
 - `scripts/` — Python analysis code: contrast extraction, random-effects meta-analysis, PyDESeq2 tests, ortholog mapping, permutation and gene-set tests, figures.
 - `freeze/` — frozen predictions, analysis plans and freeze logs.
 - `results/` — summary outputs behind the pilot numbers: the OSD-375 blind-test results, mapping QC and deviations, the Arabidopsis core, tomato transfer bounds, the depth-matched light check, and liver permutation and contamination checks.

@@ -1,0 +1,14 @@
+# Versions used for the pilot analyses (Python 3.13).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+pydeseq2==0.7.0
+anndata==0.14.0
+matplotlib==3.11.2
+pyarrow==26.0.1
+requests==2.34.2
+# Only for building the proposal PDF (scripts/build_pdf.py)
+markdown==3.11
+weasyprint==70.0
+# External tool (not pip): kallisto 0.52.0, used by scripts/quant_one.sh for OSD-375 reads
