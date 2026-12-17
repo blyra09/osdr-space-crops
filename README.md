@@ -1,5 +1,9 @@
 # OSDR space crops: does the seedling spaceflight response transfer to crops?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25361303.svg)](https://doi.org/10.5281/zenodo.25361303)
+
+Archived on Zenodo: v0.1.0 is doi:10.5281/zenodo.25361303; all versions: doi:10.5281/zenodo.25361302.
+
 Pilot analyses for an entry in NASA's Data to Discovery Challenge (Space Crops track), using public data from the NASA Open Science Data Repository (OSDR). Lead: Brian Lyra. The analysis code was written with an AI assistant (Claude, Anthropic) under his direction.
 
 Data are courtesy of the NASA Open Science Data Repository (https://osdr.nasa.gov/bio/repo).

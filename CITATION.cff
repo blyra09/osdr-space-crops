@@ -14,7 +14,15 @@ authors:
 license: MIT
 repository-code: "https://github.com/blyra09/osdr-space-crops"
 version: "0.1.0"
-date-released: "2026-12-15"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25361302"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25361303"
+    description: "Archived snapshot of v0.1.0 on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25361302"
+    description: "All versions (concept DOI)"
 keywords:
   - spaceflight
   - plant biology
