@@ -31,6 +31,17 @@ The decision rule fixed in the plan was: a one-sided 95% upper bound on rho belo
 
 Deviations from the plan (written before any OSD-375 expression data were quantified) are in `results/brachy_deviations.txt`. The main one: reads were quantified with kallisto on the first 2 million R1 reads per sample instead of the full GeneLab STAR + RSEM pipeline, because the raw data (~463 GB) did not fit the available workspace. Per-sample mapping rates are in `results/brachy_mapping_qc.csv`. The test itself is `scripts/brachy_test.py` (quantification: `scripts/quant_one.sh`).
 
+### Robustness check: a second, non-overlapping set of reads (added 17 Dec 2026)
+
+The frozen analysis used the first 2 million R1 reads per sample. To check that this shortcut does not drive the result, reads 2,000,001–4,000,000 were quantified for all 48 samples with the same index and settings (`scripts/quant_chunk2.sh`) and scored with the unchanged test script (`QDIR=q2`); both sets were also pooled (4 million reads per sample, `QDIR=q4`).
+
+| Tissue | rho: frozen / second set / pooled | 95% upper bound: frozen / second set / pooled |
+| --- | --- | --- |
+| Roots | -0.024 / -0.018 / -0.019 | 0.092 / 0.102 / 0.121 |
+| Shoots | -0.211 / -0.195 / -0.206 | -0.053 / -0.041 / -0.039 |
+
+Shoots robustly do not transfer. In roots the estimate stays near zero, but with more reads the upper bound moves above 0.10, so a modest positive correlation cannot be excluded: roots are better described as inconclusive. The frozen decision rule, applied to the frozen analysis, is unchanged. Results: `results/brachy_results_chunk2_reads2to4M.csv`, `results/brachy_results_pooled4M.csv` and the matching noise-ceiling files.
+
 ### Exploratory follow-up: hardware-matched predictions (post hoc)
 
 After unblinding, the pooled Arabidopsis prediction was rebuilt from one hardware class at a time (same frozen ortholog map; z from `results/arabidopsis_meta_merged.csv`) and scored with the unchanged test script (`scripts/hardware_matched.py`; results in `results/brachy_hardware_matched_exploratory.csv`). The motivation: the Brachypodium flight grew in fan-ventilated Veggie units, while most Arabidopsis data come from sealed canisters and Petri plates.
